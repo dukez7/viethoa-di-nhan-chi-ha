@@ -5,6 +5,12 @@
 
 Bản dịch tiếng Việt của fan cho game 异人之下 bản PC 1.0.200.2011. Việt hoá bởi dukez7.
 
+## Bản Việt hoá thay đổi những gì
+
+Bản Việt hoá chỉ đổi ngôn ngữ của game: chữ dịch, font có dấu tiếng Việt, và cỡ chữ, vị trí chữ trên giao diện để câu dịch hiển thị vừa.
+
+Tôi cam kết không sửa gì liên quan tới lối chơi. File chạy của game (exe, dll), chỉ số nhân vật, sát thương, phần thưởng và dữ liệu tài khoản đều giữ nguyên.
+
 ## Cách cài
 
 1. Tắt game.
