@@ -1,7 +1,7 @@
 # Việt hoá Dị Nhân Chi Hạ (异人之下)
 
 [![Phiên bản](https://img.shields.io/github/v/release/dukez7/viethoa-di-nhan-chi-ha?label=Phi%C3%AAn%20b%E1%BA%A3n&color=e0a040)](https://github.com/dukez7/viethoa-di-nhan-chi-ha/releases/latest)
-[![Lượt tải](https://img.shields.io/github/downloads/dukez7/viethoa-di-nhan-chi-ha/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2ea44f)](https://github.com/dukez7/viethoa-di-nhan-chi-ha/releases/latest/download/VietHoa_DiNhanChiHa.exe)
+[![Lượt tải](https://img.shields.io/github/downloads/dukez7/viethoa-di-nhan-chi-ha/VietHoa_DiNhanChiHa.exe?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2ea44f)](https://github.com/dukez7/viethoa-di-nhan-chi-ha/releases/latest/download/VietHoa_DiNhanChiHa.exe)
 
 Bản dịch tiếng Việt của fan cho game 异人之下 bản PC 1.0.200.2011. Việt hoá bởi dukez7.
 
